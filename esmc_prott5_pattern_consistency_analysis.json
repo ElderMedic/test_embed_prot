@@ -1,0 +1,11 @@
+{
+  "common_proteins_count": 4402,
+  "sample_size": 4402,
+  "consistency_metrics": {
+    "Neighborhood Structure Consistency \uff08\u90bb\u57df\u7ed3\u6784\u4e00\u81f4\u6027\uff09": 0.21805997273966382,
+    "Ranking Consistency \uff08\u6392\u5e8f\u4e00\u81f4\u6027\uff09": 0.5602790521291158,
+    "Clustering Consistency \uff08\u805a\u7c7b\u4e00\u81f4\u6027\uff09": 0.1988793515645642
+  },
+  "overall_consistency": 0.3257394588111146,
+  "interpretation": "low"
+}
